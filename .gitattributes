@@ -1,0 +1,8 @@
+* text=auto
+*.go text eol=lf
+*.sh text eol=lf
+.githooks/* text eol=lf
+*.cs text eol=crlf
+*.ico binary
+*.png binary
+tests/** linguist-vendored=true
